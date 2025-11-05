@@ -1,14 +1,14 @@
-### Navigation
+## Navigation
 
-**Getting Started**
+### **Getting Started**
 - [Home](Home)
 - [Installation](Installation)
 - [Usage](Usage)
 
-**Documentation**
+### **Documentation**
 - [Building Corpus](Building-Corpus)
 - [API Reference](API-Reference)
 - [Architecture](Architecture)
 
-**Help**
+### **Help**
 - [FAQ](FAQ)
