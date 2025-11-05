@@ -2,13 +2,13 @@
 
 ### **Getting Started**
 - [Home](Home)
-- [Installation](Installation)
-- [Usage](Usage)
+- [Installation](Installation.md)
+- [Usage](Usage.md)
 
 ### **Documentation**
-- [Building Corpus](Building-Corpus)
-- [API Reference](API-Reference)
-- [Architecture](Architecture)
+- [Building Corpus](Building-Corpus.md)
+- [API Reference](API-Reference.md)
+- [Architecture](Architecture.md)
 
 ### **Help**
-- [FAQ](FAQ)
+- [FAQ](FAQ.md)
